@@ -24,14 +24,14 @@
       },
       "devDependencies": {
         "@types/bun": "^1.2.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
       },
     },
     "packages/docs": {
       "name": "@elysia9x/docs",
       "version": "0.1.0",
       "devDependencies": {
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^5.9.3",
         "vitepress": "^1.6.4",
       },
@@ -44,7 +44,7 @@
       },
       "devDependencies": {
         "@types/bun": "^1.2.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^5.9.3",
       },
     },
@@ -56,7 +56,7 @@
       },
       "devDependencies": {
         "@types/bun": "^1.2.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^5.9.3",
       },
     },
@@ -68,7 +68,7 @@
       },
       "devDependencies": {
         "@types/bun": "^1.2.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^5.9.3",
       },
     },
@@ -80,7 +80,7 @@
       },
       "devDependencies": {
         "@types/bun": "^1.2.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^5.9.3",
       },
     },
@@ -328,31 +328,11 @@
 
     "@types/mdurl": ["@types/mdurl@2.0.0", "", {}, "sha512-RGdgjQUZba5p6QEFAVx2OGb8rQDL/cPRG7GiedRzMcJ1tYnUANBncjbSB1NRGwbvjcPeikRABz2nshyPk1bhWg=="],
 
-    "@types/node": ["@types/node@26.6.6", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog=="],
+    "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
 
     "@types/unist": ["@types/unist@3.0.3", "", {}, "sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q=="],
 
     "@types/web-bluetooth": ["@types/web-bluetooth@0.0.21", "", {}, "sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA=="],
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     "@ungap/structured-clone": ["@ungap/structured-clone@1.4.0", "", {}, "sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ=="],
 

@@ -13,7 +13,7 @@
     "context7:submit": "bun scripts/context7-submit-llms.ts"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^5.9.3",
     "vitepress": "^1.6.4"
   }
