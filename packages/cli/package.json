@@ -28,7 +28,7 @@
     "@types/node": "^26.6.6"
   },
   "engines": {
-    "bun": ">=1.2.0"
+    "bun": ">=1.4.5"
   },
   "publishConfig": {
     "access": "public",
