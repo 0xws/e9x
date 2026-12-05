@@ -37,3 +37,5 @@ jobs:
         run: bun run check
       - name: Validate distributable plugin manifests
         run: bun run validate:plugins
+      - name: Validate generated LLM context
+        run: bun run --filter @elysia9x/docs llms:validate
