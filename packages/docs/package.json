@@ -11,7 +11,8 @@
     "llms:generate": "bun scripts/generate-llms.ts",
     "typecheck": "tsc --noEmit",
     "context7:submit": "bun scripts/context7-submit-llms.ts",
-    "llms:validate": "bun scripts/validate-llms.ts"
+    "llms:validate": "bun scripts/validate-llms.ts",
+    "test": "bun test"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
