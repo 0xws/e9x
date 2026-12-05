@@ -79,6 +79,7 @@ for (const required of [
   'guide/agents',
   'standard/change-policy',
   'guide/cli-governance',
+  'guide/cli-rule-reference',
   'guide/adr',
   'guide/project-record',
 ]) {
