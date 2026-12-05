@@ -1,8 +1,10 @@
 import { describe, expect, test } from 'bun:test'
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const docsRoot = path.resolve(import.meta.dir, '../docs')
+const scriptDir = path.dirname(fileURLToPath(import.meta.url))
+const docsRoot = path.resolve(scriptDir, '../docs')
 
 describe('documentation source integrity', () => {
   test('navigation targets have corresponding source pages', async () => {
