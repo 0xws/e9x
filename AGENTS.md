@@ -106,7 +106,3 @@ bun run --filter @elysia9x/docs typecheck
 bun run --filter @elysia9x/docs build
 bun run validate:plugins
 ```
-
-## Explicit human gates
-
-Only the repository owner can approve deployed documentation, standard maturity acceptance, production deployment and the Gemini delegation gate. Gemini must not receive downstream application implementation context or instructions until the documented standard gate is satisfied and the owner has reviewed the deployed documentation.
