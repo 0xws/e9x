@@ -2,6 +2,8 @@
 
 ## Authority and maintenance
 
+The normative keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY follow [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119), with uppercase interpretation clarified by [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174). CONDITIONAL is an E9X applicability label, not an RFC keyword.
+
 The normative catalogue is maintained in `standard/requirements.md`. This page defines how that catalogue changes. The documentation site is the source of truth for maintained E9X guidance; generated LLM files are derived artifacts.
 
 Each maintained standard release MUST identify a release tag or immutable commit, standard version, publication date, maintainers and change summary. The repository currently describes a proposed 0.1.0 catalogue; it is not retroactively binding on projects until they explicitly adopt that release.
