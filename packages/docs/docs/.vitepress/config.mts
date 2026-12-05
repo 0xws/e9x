@@ -51,6 +51,7 @@ export default defineConfig({
           { text: 'Ongoing development', link: '/guide/development-workflow' },
           { text: 'Reference feature', link: '/guide/reference-feature' },
           { text: 'Compatibility and versioning', link: '/guide/compatibility' },
+          { text: 'Project adoption record', link: '/guide/project-record' },
         ],
       },
       {
