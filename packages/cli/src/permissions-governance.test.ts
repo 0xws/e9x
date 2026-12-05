@@ -61,6 +61,18 @@ function validProtected(overrides: Partial<PermissionEntry> = {}): PermissionEnt
   }
 }
 
+function validProtectedWithout(...keys: Array<keyof PermissionEntry>): PermissionEntry {
+  const entry = validProtected()
+  for (const key of keys) delete entry[key]
+  return entry
+}
+
+function validPublicWithout(...keys: Array<keyof PermissionEntry>): PermissionEntry {
+  const entry = validPublic()
+  for (const key of keys) delete entry[key]
+  return entry
+}
+
 function validPublic(overrides: Partial<PermissionEntry> = {}): PermissionEntry {
   return {
     feature: 'missions',
@@ -144,7 +156,7 @@ describe('route declaration and policy checks', () => {
   })
 
   test('requires a registered policy for protected routes', async () => {
-    const noPolicy = await audit(await makeFixture({ entries: [validProtected({ policy: undefined })] }))
+    const noPolicy = await audit(await makeFixture({ entries: [validProtectedWithout('policy')] }))
     expect(noPolicy.ids).toContain('AUTHZ.POLICY_MISSING')
 
     const unknownPolicy = await audit(await makeFixture({ entries: [validProtected({ policy: 'mission.admin' })] }))
@@ -153,7 +165,7 @@ describe('route declaration and policy checks', () => {
 
   test('requires resource scope and an authorization-test reference', async () => {
     const result = await audit(await makeFixture({
-      entries: [validProtected({ resourceScope: undefined, authorizationTest: undefined })],
+      entries: [validProtectedWithout('resourceScope', 'authorizationTest')],
     }))
     expect(result.ids).toContain('AUTHZ.RESOURCE_SCOPE_UNDECLARED')
     expect(result.ids).toContain('AUTHZ.TEST_REFERENCE_MISSING')
@@ -175,7 +187,7 @@ describe('route declaration and policy checks', () => {
 describe('protected permission review lifecycle', () => {
   test('requires reviewer and review timestamps', async () => {
     const result = await audit(await makeFixture({
-      entries: [validProtected({ reviewer: undefined, reviewedAt: undefined, expiresAt: undefined })],
+      entries: [validProtectedWithout('reviewer', 'reviewedAt', 'expiresAt')],
     }))
     expect(result.ids).toContain('AUTHZ.REVIEW_INCOMPLETE')
   })
@@ -206,7 +218,7 @@ describe('protected permission review lifecycle', () => {
 describe('public permission review lifecycle', () => {
   test('requires a reason, reviewer, review date and expiry', async () => {
     const result = await audit(await makeFixture({
-      entries: [validPublic({ reason: undefined, reviewer: undefined, reviewedAt: undefined, expiresAt: undefined })],
+      entries: [validPublicWithout('reason', 'reviewer', 'reviewedAt', 'expiresAt')],
     }))
     expect(result.ids).toContain('AUTHZ.PUBLIC_REVIEW_INCOMPLETE')
   })
