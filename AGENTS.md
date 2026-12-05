@@ -20,6 +20,7 @@ A lower-ranked source cannot silently override a higher-ranked one. If the confl
 Before editing:
 
 - Read this file and package-specific guidance.
+- Read `packages/docs/docs/standard/requirements.md` and `packages/docs/docs/standard/change-policy.md` when changing the standard itself; normative edits require human maintainer review.
 - Identify the governing standard version, project profile and applicable overlays when working on an adopting application.
 - Inspect relevant ADRs, feature public APIs, data ownership, permission declarations, tests and CI behavior.
 - Classify the task (feature, contract, security, data, reliability/operations, tooling, documentation or architecture).
