@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const description =
-  'A production engineering standard for Bun and TypeScript applications: feature architecture, BFF contracts, authorization, deployment, and deterministic governance.'
+  'A production engineering standard for Bun and TypeScript applications: normative requirements, architecture, adoption, migration, security, reliability and governed AI engineering.'
 const basePath = process.env.DOCS_BASE
   ? `/${process.env.DOCS_BASE.replace(/^\/+|\/+$/g, '')}/`
   : '/'
@@ -27,22 +27,34 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Elysia9X',
     nav: [
-      { text: 'Guide', link: '/guide/introduction' },
+      { text: 'Start here', link: '/guide/introduction' },
+      { text: 'Standard', link: '/standard/requirements' },
+      { text: 'Adoption', link: '/guide/adoption' },
       { text: 'Architecture', link: '/guide/architecture' },
       { text: 'CLI', link: '/guide/cli' },
-      { text: 'Context7', link: '/guide/context7' },
       { text: 'GitHub', link: 'https://github.com/0xws/e9x' },
     ],
     sidebar: [
       {
-        text: 'Introduction',
+        text: 'Understand E9X',
         items: [
           { text: 'What is Elysia9X?', link: '/guide/introduction' },
           { text: 'Principles', link: '/guide/principles' },
+          { text: 'Normative requirements', link: '/standard/requirements' },
         ],
       },
       {
-        text: 'Architecture',
+        text: 'Adopt and evolve',
+        items: [
+          { text: 'New project adoption', link: '/guide/adoption' },
+          { text: 'Existing project migration', link: '/guide/migration' },
+          { text: 'Ongoing development', link: '/guide/development-workflow' },
+          { text: 'Reference feature', link: '/guide/reference-feature' },
+          { text: 'Compatibility and versioning', link: '/guide/compatibility' },
+        ],
+      },
+      {
+        text: 'Architecture and delivery',
         items: [
           { text: 'System architecture', link: '/guide/architecture' },
           { text: 'Feature modules', link: '/guide/features' },
@@ -50,15 +62,17 @@ export default defineConfig({
           { text: 'Data and migrations', link: '/guide/data' },
           { text: 'Deployment', link: '/guide/deployment' },
           { text: 'Testing and operations', link: '/guide/quality-operations' },
+          { text: 'Architecture decisions (ADR)', link: '/guide/adr' },
         ],
       },
       {
-        text: 'Tooling',
+        text: 'Governance and tooling',
         items: [
-          { text: 'CLI', link: '/guide/cli' },
-          { text: 'Agent integrations', link: '/guide/agents' },
+          { text: 'CLI overview', link: '/guide/cli' },
+          { text: 'CLI rule governance', link: '/guide/cli-governance' },
+          { text: 'AI-agent contract', link: '/guide/agents' },
           { text: 'Plugin development', link: '/guide/plugin-development' },
-          { text: 'Context7 and llms.txt', link: '/guide/context7' },
+          { text: 'Context7 and LLM context', link: '/guide/context7' },
         ],
       },
     ],
