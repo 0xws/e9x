@@ -77,6 +77,9 @@ for (const required of [
   'guide/reference-feature',
   'guide/compatibility',
   'guide/agents',
+  'standard/change-policy',
+  'guide/cli-governance',
+  'guide/adr',
 ]) {
   if (!expected.has(required)) failures.push(`Required documentation source missing: ${required}.md`)
 }
