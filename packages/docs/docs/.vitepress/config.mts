@@ -72,6 +72,7 @@ export default defineConfig({
         items: [
           { text: 'CLI overview', link: '/guide/cli' },
           { text: 'CLI rule governance', link: '/guide/cli-governance' },
+          { text: 'Implemented rule reference', link: '/guide/cli-rule-reference' },
           { text: 'AI-agent contract', link: '/guide/agents' },
           { text: 'Plugin development', link: '/guide/plugin-development' },
           { text: 'Context7 and LLM context', link: '/guide/context7' },
