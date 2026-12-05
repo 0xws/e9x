@@ -9,14 +9,16 @@ This catalogue is normative. The surrounding guide explains rationale and implem
 
 ## 1. Requirement language
 
-The key words **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, **MAY** and **CONDITIONAL** are interpreted as follows:
+E9X uses the requirement-keyword conventions defined by **[RFC 2119, Key words for use in RFCs to Indicate Requirement Levels](https://www.rfc-editor.org/rfc/rfc2119)** and clarified by **[RFC 8174, Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words](https://www.rfc-editor.org/rfc/rfc8174)**.
 
-- **MUST / MUST NOT:** mandatory for every in-scope project. A deviation is non-conforming and requires an approved, time-bounded exception before the affected change is released.
-- **SHOULD / SHOULD NOT:** expected default. A deviation is acceptable only when the decision and consequences are recorded and reviewed.
-- **MAY:** optional; adoption is a local design choice.
-- **CONDITIONAL:** mandatory only when its applicability condition is true. The condition and evidence must be recorded.
+In accordance with RFC 8174, the normative meanings below apply when these terms appear in all capitals:
 
-A requirement marked **manual** is not mechanically enforced by the CLI. A scanner result is evidence about source patterns, not proof of runtime behavior.
+- **MUST / MUST NOT:** absolute requirements or prohibitions. A deviation is non-conforming and requires an approved, time-bounded exception before the affected change is released.
+- **SHOULD / SHOULD NOT:** a recommendation for which valid reasons may exist to depart; the consequences must be understood, justified and documented before choosing a different course.
+- **MAY:** truly optional behavior; one implementation may include it and another omit it without violating the requirement.
+- **CONDITIONAL:** an E9X applicability label, not an RFC 2119 keyword. The requirement level and the condition are both stated in the requirement row; it is mandatory only when that condition applies.
+
+E9X uses uppercase forms to make normative statements visually unambiguous. The RFC keyword interpretation does not convert an illustrative example, rationale or ordinary prose use into a normative requirement. A requirement marked **manual** is not mechanically enforced by the CLI. A scanner result is evidence about source patterns, not proof of runtime behavior.
 
 ## 2. Profiles and applicability
 
@@ -36,7 +38,7 @@ Overlays:
 - **SENSITIVE-DATA:** activates data classification, minimization, retention, access logging and deletion requirements appropriate to the data.
 - **PAYMENTS:** activates payment-provider verification, idempotency, reconciliation and financial audit requirements.
 - **PUBLIC-CRITICAL:** activates stronger availability, recovery, incident and change-control evidence.
-- **ASYNC:** activates durable delivery, retry bounds, dead-letter/replay and idempotency requirements for asynchronous work.
+- **ASYNC:** activates durable delivery, retry bounds, dead-letter/replay and idempotency requirements.
 
 A project MUST record why selected overlays apply or do not apply. Unknown risk is not a reason to silently omit an overlay; record it as an open risk and obtain human review.
 
@@ -51,7 +53,7 @@ Every requirement has a stable identifier and the following fields:
 - **Enforcement:** CLI, CI/test, human review or a combination.
 - **Exception:** how a justified deviation is recorded.
 
-Exceptions MUST include the requirement ID, affected scope, rationale, risk, compensating control, approving owner, expiry/review date and issue/ADR link. Security, privacy, authorization, tenant-isolation and destructive data requirements cannot be waived by an agent. They require a human owner’s approval. Expired exceptions are non-conforming until renewed.
+Exceptions MUST include the requirement ID, affected scope, rationale, risk, compensating control, approving owner, expiry/review date and issue/ADR link. Security, privacy, authorization, tenant-isolation and destructive data requirements cannot be waived by an agent. They require a human owner’s approval before the exception takes effect.
 
 ## 4. Catalogue
 
