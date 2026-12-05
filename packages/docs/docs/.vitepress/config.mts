@@ -41,6 +41,7 @@ export default defineConfig({
           { text: 'What is Elysia9X?', link: '/guide/introduction' },
           { text: 'Principles', link: '/guide/principles' },
           { text: 'Normative requirements', link: '/standard/requirements' },
+          { text: 'Standard change policy', link: '/standard/change-policy' },
         ],
       },
       {
