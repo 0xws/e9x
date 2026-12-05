@@ -140,7 +140,7 @@ describe('permission manifest validation', () => {
 describe('route declaration and policy checks', () => {
   test('reports duplicate normalized route declarations', async () => {
     const entry = validProtected()
-    const result = await audit(await makeFixture({ entries: [entry, { ...entry, path: '/missions/:id' }] }))
+    const result = await audit(await makeFixture({ entries: [entry, { ...entry, method: 'get' }] }))
     expect(result.ids).toContain('AUTHZ.DUPLICATE_DECLARATION')
   })
 
