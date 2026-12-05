@@ -81,7 +81,7 @@ async function init(): Promise<void> {
 
 async function doctor(): Promise<void> {
   const checks: Array<[string, boolean, string]> = []
-  checks.push(['Bun runtime', typeof Bun !== 'undefined', 'Install Bun 1.2 or later to run this CLI.'])
+  checks.push(['Bun runtime', typeof Bun !== 'undefined', 'Install Bun 1.4.5 or later to run this CLI.'])
   checks.push(['Project directory', await exists(root), `Project directory not found: ${root}`])
   checks.push(['package.json', await exists(path.join(root, 'package.json')), 'Run this inside a project or use --cwd.'])
   checks.push(['features/ directory', await exists(path.join(root, 'features')), 'Create features/ or configure your project layout.'])

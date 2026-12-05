@@ -14,7 +14,7 @@
 [![Bun](https://img.shields.io/badge/runtime-Bun_1.4.5-black?logo=bun)](https://bun.com)
 [![TypeScript](https://img.shields.io/badge/language-TypeScript-blue?logo=typescript)](https://www.typescriptlang.org/)
 
-[Documentation](https://0xws.github.io/e9x/) · [CLI](./packages/cli) · [Plugins](./packages/plugins) · [Discussions](https://github.com/0xws/e9x/discussions) · [Issues](https://github.com/0xws/e9x/issues)
+[Documentation](https://0xws.github.io/e9x/) · [Normative standard](https://0xws.github.io/e9x/standard/requirements) · [Adoption](https://0xws.github.io/e9x/guide/adoption) · [Migration](https://0xws.github.io/e9x/guide/migration) · [CLI](./packages/cli) · [Plugins](./packages/plugins) · [Discussions](https://github.com/0xws/e9x/discussions) · [Issues](https://github.com/0xws/e9x/issues)
 
 </div>
 

@@ -4,5 +4,6 @@
     "types": ["node"],
     "noEmit": true
   },
-  "include": ["docs/.vitepress/**/*.ts", "docs/.vitepress/**/*.mts", "scripts/**/*.ts"]
+  "include": ["docs/.vitepress/**/*.ts", "docs/.vitepress/**/*.mts", "scripts/**/*.ts"],
+  "exclude": ["scripts/**/*.test.ts"]
 }
