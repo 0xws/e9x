@@ -1,7 +1,7 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "types": ["node"],
+    "types": ["node", "bun"],
     "noEmit": true
   },
   "include": ["docs/.vitepress/**/*.ts", "docs/.vitepress/**/*.mts", "scripts/**/*.ts"]
