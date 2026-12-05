@@ -80,6 +80,7 @@ for (const required of [
   'standard/change-policy',
   'guide/cli-governance',
   'guide/adr',
+  'guide/project-record',
 ]) {
   if (!expected.has(required)) failures.push(`Required documentation source missing: ${required}.md`)
 }
