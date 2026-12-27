@@ -28,8 +28,8 @@
     "provenance": true
   },
   "devDependencies": {
-    "@types/bun": "^1.2.0",
-    "@types/node": "^26.6.6",
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
     "typescript": "^5.9.3"
   }
 }
